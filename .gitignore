@@ -1,0 +1,24 @@
+target/
+.idea/
+.vscode/
+*.iml
+.DS_Store
+*.log
+
+# Maven wrapper cache
+.mvn/wrapper/maven-wrapper.jar
+
+# Build artifacts
+*.class
+*.jar
+*.war
+*.ear
+
+# macOS
+.AppleDouble
+.LSOverride
+
+# Environment and local overrides
+.env
+.env.*
+*.local

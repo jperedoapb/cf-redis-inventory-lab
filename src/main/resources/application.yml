@@ -1,0 +1,23 @@
+server:
+  port: 8080
+
+spring:
+  data:
+    redis:
+      timeout: 2s
+      cluster:
+        nodes: localhost:7000,localhost:7001,localhost:7002,localhost:7003,localhost:7004,localhost:7005
+  cache:
+    type: redis
+  session:
+    store-type: redis
+    timeout: 30m
+
+app:
+  reset-on-startup: true
+  rate-limit:
+    requests-per-minute: 100
+  leaderboard:
+    key: leaderboard:products:viewed
+  stock:
+    key-prefix: "stock:product:"
